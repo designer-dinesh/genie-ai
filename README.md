@@ -185,3 +185,51 @@ curl -X PUT http://localhost:8000/api/v1/customer-settings \
     "neo4j_password":"neo4j_secret"
   }'
 ```
+
+---
+
+## 🏗️ System Architecture
+
+OmniRAG OS follows a modular architecture designed for flexible AI orchestration.
+
+### Core Processing Workflow
+
+1. **User Input** – Accepts user queries and instructions.
+2. **Query Analysis** – Identifies the query type and requirements.
+3. **AI Model Selection** – Selects the configured local or cloud model.
+4. **RAG Retrieval** – Retrieves relevant information using the selected RAG strategy.
+5. **Parallel Processing** – Executes independent processing pipelines concurrently.
+6. **Response Evaluation** – Evaluates retrieved evidence and resolves conflicts.
+7. **Final Response** – Combines the results into a unified response.
+
+### Technology Stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | Next.js, React |
+| Backend | Python |
+| AI Models | Ollama, Cloud LLMs |
+| Retrieval | Multi-RAG |
+| Database | Project-configured database |
+| Integration | API and MCP |
+
+### 🛣️ Future Roadmap
+
+- [ ] Advanced agent collaboration
+- [ ] More RAG retrieval strategies
+- [ ] Real-time monitoring dashboard
+- [ ] Advanced evaluation and benchmarking
+- [ ] Improved documentation and API examples
+
+---
+
+## 🤝 Contributing
+
+Contributions, bug reports, documentation improvements, and feature suggestions are welcome.
+
+1. Fork the repository.
+2. Create a feature branch.
+3. Make your changes.
+4. Submit a Pull Request.
+5. Wait for review and approval.
+
